@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+  --accent: #ffffff;
+  --glass: rgba(255, 255, 255, 0.02);
+  --border: rgba(255, 255, 255, 0.04);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+::selection {
+  background: white;
+  color: black;
+}
+
+/* Monolithic Typography */
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.04em;
+  font-weight: 500;
+}
+
+.text-monolithic {
+  font-size: clamp(4rem, 15vw, 25rem);
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+}
+
+.premium-blur {
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  backdrop-filter: blur(40px) saturate(180%);
+}
+
+.chromatic-aberration {
+  text-shadow: 
+    -1px 0 rgba(255,0,0,0.5), 
+    1px 0 rgba(0,255,255,0.5);
+  filter: contrast(110%) brightness(110%);
+}
+
+/* Ultra-Premium Glass */
+.obsidian-glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  backdrop-filter: blur(40px) saturate(180%);
+  border: 0.5px solid var(--border);
+  box-shadow:
+    inset 0 0 40px rgba(255, 255, 255, 0.01),
+    0 20px 80px rgba(0, 0, 0, 0.8);
+}
+
+/* Living Void Enhancements */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.02; /* Reduced from 0.05 */
+  pointer-events: none;
+  z-index: 10000;
+  mix-blend-mode: overlay;
+}
+
+.light-leak {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(200px); /* More blurred */
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 80%); /* Reduced opacity */
+  animation: float-leak var(--leak-duration, 20s) ease-in-out infinite alternate;
+}
+
+@keyframes float-leak {
+  from { transform: translate(0, 0) scale(1); opacity: 0.2; }
+  to { transform: translate(10%, 10%) scale(1.2); opacity: 0.4; }
+}
+
+/* Cinematic Reveal */
+.stagger-reveal span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: reveal-text 1.2s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+@keyframes reveal-text {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-bloom {
+  background-color: var(--card-accent);
+  filter: blur(60px);
+  opacity: 0;
+  transition: opacity 1s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.group:hover .card-bloom {
+  opacity: 0.15;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

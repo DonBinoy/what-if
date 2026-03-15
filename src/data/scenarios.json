@@ -1,0 +1,114 @@
+[
+  {
+    "id": "dino-miss",
+    "title": "The Asteroid Missed",
+    "category": "Prehistoric",
+    "description": "What if the Chicxulub asteroid had passed Earth by 66 million years ago?",
+    "thumbnail": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800",
+    "accent": "#4a5d23",
+    "milestones": [
+      {
+        "period": "65 Million BC",
+        "insight": "Dinosaur Diversification",
+        "chronicle": "Instead of extinction, dinosaurs continue to evolve. Smaller, feathered theropods begin to develop complex social structures and primitive tool use.",
+        "theme": "lush-jungle"
+      },
+      {
+        "period": "1 Million BC",
+        "insight": "The Rise of Saurian Intelligence",
+        "chronicle": "A dominant species of highly intelligent dromaeosaurids establishes the first settlements. Mammals remain small, nocturnal scavengers in the shadows of giants.",
+        "theme": "ancient-swamp"
+      },
+      {
+        "period": "Present Day",
+        "insight": "The Reptilian Renaissance",
+        "chronicle": "A global civilization of reptilian descendants thrives, with architecture grown from bio-engineered flora. Human-like primates never evolved.",
+        "theme": "biological-metropolis"
+      }
+    ]
+  },
+  {
+    "id": "internet-blackout",
+    "title": "The Great Silence",
+    "category": "Apocalypse",
+    "description": "What if a solar flare permanently destroyed all global digital infrastructure tomorrow?",
+    "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
+    "accent": "#1a1a1a",
+    "milestones": [
+      {
+        "period": "Day 1",
+        "insight": "The Global Disconnect",
+        "chronicle": "Panic ensues as banking, logistics, and communication systems go dark. Planes are grounded, and the 'Infinite Scroll' ends abruptly.",
+        "theme": "chaos-static"
+      },
+      {
+        "period": "Year 1",
+        "insight": "The Analog Pivot",
+        "chronicle": "Society reorganizes around local trade and physical mail. The 'Physical Archive' becomes the most valuable resource on Earth.",
+        "theme": "dusty-library"
+      },
+      {
+        "period": "Year 50",
+        "insight": "Post-Digital Neo-Medievalism",
+        "chronicle": "A new generation grows up viewing the 'Internet' as a mythological era of magic and instant knowledge.",
+        "theme": "rustic-rebirth"
+      }
+    ]
+  },
+  {
+    "id": "type-ii-civ",
+    "title": "Taming the Star",
+    "category": "Futuristic",
+    "description": "What if humanity successfully built a Dyson Swarm by the year 2100?",
+    "thumbnail": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=800",
+    "accent": "#00f2ff",
+    "milestones": [
+      {
+        "period": "Year 2100",
+        "insight": "Energy Abundance",
+        "chronicle": "The first panels of the Dyson Swarm begin capturing solar energy. Scarcity is eliminated on Earth, fueling a new era of expansion.",
+        "theme": "golden-orbit"
+      },
+      {
+        "period": "Year 2500",
+        "insight": "The Stellar Ring",
+        "chronicle": "Humanity has terraformed Mars and Venus. Earth is now a protected nature reserve, while the majority of our species lives in orbital habitats.",
+        "theme": "nebula-void"
+      },
+      {
+        "period": "Year 10,000",
+        "insight": "Ascendance",
+        "chronicle": "Mind-uploading and interstellar travel are routine. Our consciousness occupies the entire solar system's energy output.",
+        "theme": "pure-light"
+      }
+    ]
+  },
+  {
+    "id": "alexandria-survived",
+    "title": "The Library Eternal",
+    "category": "Ancient",
+    "description": "What if the Library of Alexandria was never destroyed, preserving all ancient knowledge?",
+    "thumbnail": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&q=80&w=800",
+    "accent": "#c5a059",
+    "milestones": [
+      {
+        "period": "400 AD",
+        "insight": "Steam-Powered Rome",
+        "chronicle": "Hero of Alexandria's steam engine designs are perfected. The first primitive industrial revolution begins in the Mediterranean.",
+        "theme": "bronze-industrial"
+      },
+      {
+        "period": "1000 AD",
+        "insight": "Celestial Navigation",
+        "chronicle": "With centuries of astronomical records preserved, the first manned flight to the moon is launched using thermal-buoyancy craft.",
+        "theme": "parchment-sky"
+      },
+      {
+        "period": "Present Day",
+        "insight": "The Hyper-Legacy",
+        "chronicle": "Humanity has colonized the galaxy. We live in a world where philosophy and science were never decoupled.",
+        "theme": "marble-tech"
+      }
+    ]
+  }
+]
